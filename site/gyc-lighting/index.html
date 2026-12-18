@@ -138,6 +138,9 @@ form.q .full{grid-column:1/-1}
 .chips span{font-size:12px;border:1px solid var(--bronze);padding:2px 9px;border-radius:20px;color:var(--lgold)}
 .note{font-size:14px;color:var(--muted)}
 @media(max-width:720px){.offer{grid-template-columns:1fr}.sw6{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.posts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.posts img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:1px solid var(--line)}
+@media(max-width:980px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <div class="bar" id="bar">5 m LED strip · EGP 120 per colour · 5 colours for EGP 499</div>
@@ -187,6 +190,11 @@ form.q .full{grid-column:1/-1}
 <button class="btn g" type="button" id="orderPack">Order the 5 colours</button>
 </div>
 </div>
+</div></section>
+
+<section id="offer-posts" style="padding-top:0"><div class="w">
+<h2>On offer now</h2><p class="sub">The 5 m strips at a discount: EGP 120 instead of 150 per roll, or five colours for EGP 499.</p>
+<div class="posts"><img src="img/offer-01-brand.jpg" alt="GYC Lighting: 5 m LED strip, 220 V, IP65, 2-year warranty" loading="lazy" width="1080" height="1080"><img src="img/offer-02-golden.jpg" alt="Golden 5 m LED strip, EGP 120 instead of 150" loading="lazy" width="1080" height="1080"><img src="img/offer-03-warm.jpg" alt="Warm 5 m LED strip, EGP 120 instead of 150" loading="lazy" width="1080" height="1080"><img src="img/offer-04-white.jpg" alt="White 5 m LED strip, EGP 120 instead of 150" loading="lazy" width="1080" height="1080"><img src="img/offer-05-blue.jpg" alt="Blue 5 m LED strip, EGP 120 instead of 150" loading="lazy" width="1080" height="1080"><img src="img/offer-06-purple.jpg" alt="Purple 5 m LED strip, EGP 120 instead of 150" loading="lazy" width="1080" height="1080"><img src="img/offer-07-bundle.jpg" alt="Five colours, 25 m, EGP 499 instead of 750 plus shipping" loading="lazy" width="1080" height="1080"></div>
 </div></section>
 
 <section id="products" style="padding-top:0"><div class="w">
