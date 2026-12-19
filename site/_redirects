@@ -13,3 +13,7 @@
 /eclipse        /cobra-egypt/eclipse-2027/   301
 /Bareeq    /bareeq/   301
 /BAREEQ    /bareeq/   301
+/loreliagroup     /lorelia-group/   301
+/loreliagroup/*   /lorelia-group/   301
+/LoreliaGroup     /lorelia-group/   301
+/lorelia          /lorelia-group/   301
